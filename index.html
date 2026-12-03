@@ -1,0 +1,771 @@
+<!doctype html>
+<html lang="en-NG">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MOVATREX: Walk, Explore, Discover, Earn | Treasure-Hunt Walking App</title>
+<meta name="description" content="MOVATREX turns everyday walking into a real-world treasure hunt. Verified steps charge your Treasure Radar, you discover hidden treasures nearby, join challenges and the monthly Grand Hunt, and earn rewards. Launching in Lagos, Abuja, Port Harcourt and Enugu.">
+<meta name="keywords" content="walk and earn app, step counter app Nigeria, treasure hunt app, fitness rewards app, move to earn, walking challenge Lagos, MOVATREX">
+<link rel="canonical" href="https://www.movatrex.com/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0E3527">
+<meta name="color-scheme" content="light">
+<!-- Open Graph / social -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MOVATREX">
+<meta property="og:title" content="MOVATREX: Walk, Explore, Discover, Earn">
+<meta property="og:description" content="The walking app that turns every step into a treasure hunt. Charge your Treasure Radar, find hidden treasures near you, and earn rewards.">
+<meta property="og:url" content="https://www.movatrex.com/">
+<meta property="og:image" content="https://www.movatrex.com/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Two MOVATREX explorers on a hilltop looking along a glowing route to a treasure chest over the city">
+<meta property="og:locale" content="en_NG">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MOVATREX: Walk, Explore, Discover, Earn">
+<meta name="twitter:description" content="The walking app that turns every step into a treasure hunt.">
+<meta name="twitter:image" content="https://www.movatrex.com/assets/og-image.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/fonts/PlusJakartaSans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/hilltop-city.webp" as="image" type="image/webp">
+<link rel="preload" href="assets/explorers.webp" as="image" type="image/webp">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Organization","@id":"https://www.movatrex.com/#org","name":"MOVATREX","url":"https://www.movatrex.com/","logo":"https://www.movatrex.com/assets/apple-touch-icon.png","slogan":"Your world. Your movement. Your rewards."},
+ {"@type":"WebSite","@id":"https://www.movatrex.com/#site","url":"https://www.movatrex.com/","name":"MOVATREX","publisher":{"@id":"https://www.movatrex.com/#org"},"inLanguage":"en-NG"},
+ {"@type":"MobileApplication","name":"MOVATREX","operatingSystem":"iOS, Android","applicationCategory":"HealthApplication","description":"A walking app that turns verified steps into a real-world treasure hunt with challenges, leaderboards, a monthly Grand Hunt and rewards.","offers":{"@type":"Offer","price":"0","priceCurrency":"NGN"},"publisher":{"@id":"https://www.movatrex.com/#org"}},
+ {"@type":"FAQPage","mainEntity":[
+  {"@type":"Question","name":"Is MOVATREX free?","acceptedAnswer":{"@type":"Answer","text":"Yes. The free plan lets you earn rewards through verified walking, discover treasures, join public missions and competitions, and earn badges. Premium (₦1,500 a month in Nigeria) adds exclusive hunts and missions, more daily discoveries, advanced stats and no ads."}},
+  {"@type":"Question","name":"How does the Treasure Radar work?","acceptedAnswer":{"@type":"Answer","text":"Every 1,000 verified steps charges one Radar pulse. Spend a pulse to scan around you. Hidden treasures show up as areas on the map, such as a mall or a park. Walk there and the app tells you when you're getting warmer, until you reach the exact spot and claim it."}},
+  {"@type":"Question","name":"Which phones does MOVATREX work on?","acceptedAnswer":{"@type":"Answer","text":"iPhone and Android. Steps come from Apple Health on iPhone and Health Connect on Android (including Samsung Health), checked against your phone's own sensors."}},
+  {"@type":"Question","name":"Where can I play?","acceptedAnswer":{"@type":"Answer","text":"MOVATREX launches in Lagos, Abuja, Port Harcourt and Enugu, with more cities to follow. Treasures only appear in safe, public, approved places."}},
+  {"@type":"Question","name":"How do rewards and cash work?","acceptedAnswer":{"@type":"Answer","text":"You earn movement points, badges, collectibles and sponsor vouchers from day one. Cash rewards in your local currency arrive in a later phase and follow published eligibility rules. Only verified activity earns rewards."}},
+  {"@type":"Question","name":"Is it safe?","acceptedAnswer":{"@type":"Answer","text":"Safety comes before rewards. The app pauses in vehicles, treasures never appear on roads, building sites or private land, and after dark only lit, approved places show treasures. Your exact location is never shown to other players."}},
+  {"@type":"Question","name":"What is the monthly Grand Hunt?","acceptedAnswer":{"@type":"Answer","text":"Each month, explorers who qualify through verified walking follow a series of clues: puzzles, check-ins and walking targets. Winners are verified before prizes are released."}}
+ ]}
+]}
+</script>
+<style>
+@font-face{font-family:'Jakarta';font-weight:200 800;font-style:normal;font-display:swap;src:url(assets/fonts/PlusJakartaSans.woff2) format('woff2')}
+:root{
+ --sand:#F7F0E3;--sand2:#EFE3CC;--cream:#FFFBF4;--ink:#0F1A14;--ink2:#4A5650;--ink3:#8A948E;
+ --forest:#0E3527;--forest2:#16503D;--deep:#08221A;--lime:#C6F432;--gold:#F2B33D;--terra:#C2562B;--violet:#6D4AFF;--plum:#3B1A86;
+ --r:28px;--sh:0 1px 2px rgba(15,26,20,.05),0 18px 40px -18px rgba(15,26,20,.28);
+ --kente:repeating-linear-gradient(90deg,#F2B33D 0 26px,#0E3527 26px 36px,#C2562B 36px 58px,#0F1A14 58px 64px,#C6F432 64px 84px,#0E3527 84px 92px,#F2B33D 92px 100px,#6D4AFF 100px 106px);
+ --mud:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72' fill='none' stroke='%23FFFFFF' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M6 10h12M12 4v12M42 8l6 6 6-6M42 16l6 6 6-6M8 44c4-6 8 6 12 0s8 6 12 0M50 40l8 8M58 40l-8 8M30 62h12M24 30v6M36 26v14M60 60h4M4 66h4'/%3E%3Ccircle cx='36' cy='56' r='2'/%3E%3Ccircle cx='64' cy='28' r='2'/%3E%3C/svg%3E");
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:'Jakarta',-apple-system,system-ui,'Segoe UI',Roboto,sans-serif;background:var(--sand);color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:hidden;line-height:1.55}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--terra)}
+.eyebrow::before{content:"";width:22px;height:4px;border-radius:2px;background:var(--kente);background-size:106px 4px}
+h1,h2,h3{letter-spacing:-.03em;line-height:1.04;font-weight:800}
+h2{font-size:clamp(34px,5vw,60px)}
+.lead{font-size:clamp(17px,1.6vw,20px);color:var(--ink2);font-weight:500;max-width:620px}
+.kente{height:10px;background:var(--kente);background-size:106px 10px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:-999px;top:8px;z-index:200;background:#fff;padding:10px 16px;border-radius:12px}.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px;border-radius:8px}
+
+/* reveal on scroll */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.08s}.rv.d2{transition-delay:.16s}.rv.d3{transition-delay:.24s}.rv.d4{transition-delay:.32s}
+
+/* buttons */
+.store{display:inline-flex;align-items:center;gap:12px;height:62px;padding:0 22px 0 18px;border-radius:18px;background:#0F1A14;color:#fff;box-shadow:0 14px 30px -14px rgba(0,0,0,.7);transition:transform .25s,box-shadow .25s}
+.store:hover{transform:translateY(-3px);box-shadow:0 20px 36px -14px rgba(0,0,0,.75)}
+.store small{display:block;font-size:11px;font-weight:600;opacity:.75;line-height:1.1}
+.store b{display:block;font-size:19px;letter-spacing:-.3px;line-height:1.15}
+.store.light{background:#fff;color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 24px;border-radius:26px;font-weight:800;font-size:16px;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn.lime{background:var(--lime);color:var(--ink);box-shadow:0 12px 26px -12px rgba(140,190,20,.9)}
+
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:100;transition:background .35s,box-shadow .35s,backdrop-filter .35s}
+header.solid{background:rgba(247,240,227,.86);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);box-shadow:0 1px 0 rgba(15,26,20,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:78px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:21px;letter-spacing:1.6px;color:#fff;transition:color .3s}
+.logo em{font-style:normal;color:var(--lime);transition:color .3s}
+header.solid .logo{color:var(--ink)}header.solid .logo em{color:#2E8B3E}
+.links{display:flex;gap:30px;font-weight:700;font-size:15px;color:rgba(255,255,255,.85)}
+.links a{position:relative}.links a::after{content:"";position:absolute;left:0;right:100%;bottom:-6px;height:3px;border-radius:2px;background:var(--lime);transition:right .3s}
+.links a:hover::after{right:0}
+header.solid .links{color:var(--ink2)}
+.nav .btn{height:46px;font-size:15px}
+.burger{display:none;width:46px;height:46px;border-radius:23px;background:rgba(255,255,255,.14);color:#fff}
+header.solid .burger{background:#fff;color:var(--ink);box-shadow:var(--sh)}
+
+/* hero */
+.hero{position:relative;min-height:100svh;background:radial-gradient(900px 600px at 78% 30%,rgba(198,244,50,.14),transparent 60%),radial-gradient(700px 500px at 10% 90%,rgba(242,179,61,.16),transparent 60%),var(--deep);color:#fff;overflow:hidden;padding:120px 0 70px}
+.hero::before{content:"";position:absolute;inset:0;background:var(--mud);opacity:.05}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 8px;border-radius:30px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);font-weight:700;font-size:14px;color:rgba(255,255,255,.9)}
+.pill i{display:inline-flex;align-items:center;justify-content:center;height:24px;padding:0 10px;border-radius:12px;background:var(--lime);color:var(--ink);font-style:normal;font-size:12px;font-weight:800}
+.hero h1{font-size:clamp(48px,7.2vw,96px);margin:24px 0 22px}
+.hero h1 .w{display:inline-block;opacity:0;transform:translateY(40px) rotate(4deg);animation:wordIn .9s cubic-bezier(.2,.8,.2,1) forwards}
+.hero h1 .w:nth-child(2){animation-delay:.12s}.hero h1 .w:nth-child(3){animation-delay:.24s}.hero h1 .w:nth-child(4){animation-delay:.36s}
+.hero h1 .earn{background:linear-gradient(90deg,var(--lime),#7EE07A,var(--gold),var(--lime));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:wordIn .9s cubic-bezier(.2,.8,.2,1) .36s forwards,shine 6s linear infinite}
+@keyframes wordIn{to{opacity:1;transform:none}}
+@keyframes shine{to{background-position:300% 0}}
+.hero .lead{color:rgba(255,255,255,.78)}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.trust{display:flex;flex-wrap:wrap;gap:22px;margin-top:30px;font-size:14px;font-weight:700;color:rgba(255,255,255,.7)}
+.trust span{display:inline-flex;align-items:center;gap:8px}.trust svg{color:var(--lime)}
+
+/* the arch: animated hero scene */
+.arch-wrap{position:relative;justify-self:center;width:min(500px,100%);perspective:1200px}
+.arch{position:relative;aspect-ratio:480/660;border-radius:999px 999px 36px 36px;overflow:hidden;box-shadow:0 0 0 8px rgba(255,255,255,.06),0 50px 90px -30px rgba(0,0,0,.8);transform-style:preserve-3d;transition:transform .6s cubic-bezier(.2,.7,.2,1);background:#2b3a2a}
+.arch .layer{position:absolute;inset:0;will-change:transform}
+.arch .photo{position:absolute;left:-3%;width:106%;top:-27%;max-width:none;height:auto;animation:push 18s ease-in-out infinite alternate}
+@keyframes push{from{transform:scale(1)}to{transform:scale(1.07) translateY(-1%)}}
+.arch .couple{position:absolute;left:-5%;bottom:-2%;width:63%;height:auto;max-width:none;filter:drop-shadow(0 12px 18px rgba(0,0,0,.35));-webkit-mask-image:linear-gradient(180deg,#000 80%,transparent);mask-image:linear-gradient(180deg,#000 80%,transparent);transform-origin:50% 100%;animation:breathe 5.5s ease-in-out infinite}
+@keyframes breathe{50%{transform:scale(1.008) translateX(4px) rotate(.3deg)}}
+.arch svg.route{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.arch::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,34,26,0) 70%,rgba(8,34,26,.55));pointer-events:none}
+.arch-ring{position:absolute;inset:-18px;border-radius:999px 999px 50px 50px;border:2px dashed rgba(198,244,50,.25);animation:spinr 60s linear infinite;pointer-events:none}
+.float{position:absolute;display:flex;align-items:center;gap:10px;padding:10px 16px 10px 10px;border-radius:20px;background:rgba(255,255,255,.92);color:var(--ink);font-weight:800;font-size:15px;box-shadow:0 20px 40px -18px rgba(0,0,0,.6);backdrop-filter:blur(10px);animation:bob 5s ease-in-out infinite;z-index:3}
+.float small{display:block;font-size:11.5px;color:var(--ink3);font-weight:700}
+.float .ib{width:38px;height:38px;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#fff}
+.f1{left:-46px;top:30%}.f2{right:-34px;top:12%;animation-delay:-2s}.f3{right:-24px;bottom:16%;animation-delay:-3.5s}
+@keyframes bob{50%{transform:translateY(-12px)}}
+@keyframes spinr{to{transform:rotate(360deg)}}
+.toast{transition:opacity .5s,transform .6s cubic-bezier(.2,1.4,.4,1)}
+
+/* marquee */
+.marquee{background:var(--forest);color:#fff;overflow:hidden;white-space:nowrap;padding:22px 0}
+.marquee .track{display:inline-flex;gap:40px;animation:mq 40s linear infinite;font-size:clamp(22px,3vw,34px);font-weight:800;letter-spacing:-.5px}
+.marquee .track span{display:inline-flex;align-items:center;gap:40px}
+.marquee .track span::after{content:"✦";color:var(--gold);font-size:.7em}
+.marquee .track .hl{color:var(--lime)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+section{position:relative}
+.sec{padding:120px 0}
+
+/* how it works */
+.how-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center;margin-top:56px}
+.steps{display:flex;flex-direction:column;gap:12px}
+.step{display:grid;grid-template-columns:56px 1fr;gap:16px;padding:20px 22px;border-radius:24px;text-align:left;transition:background .4s,box-shadow .4s,transform .4s;position:relative;overflow:hidden}
+.step .n{width:56px;height:56px;border-radius:18px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;background:var(--sand2);color:var(--ink2);transition:background .4s,color .4s}
+.step h3{font-size:21px;letter-spacing:-.4px;margin-top:4px}
+.step p{color:var(--ink2);font-size:15px;font-weight:500;margin-top:4px}
+.step .bar{position:absolute;left:22px;right:22px;bottom:10px;height:3px;border-radius:2px;background:rgba(15,26,20,.07);opacity:0}
+.step .bar i{display:block;height:100%;width:0;border-radius:2px;background:var(--forest)}
+.step.on{background:#fff;box-shadow:var(--sh);transform:translateX(8px)}
+.step.on .n{background:var(--forest);color:var(--lime)}
+.step.on .bar{opacity:1}
+.mapcard{position:relative;border-radius:36px;overflow:hidden;background:#EEF0EB;box-shadow:0 40px 80px -36px rgba(15,26,20,.55),0 0 0 10px #fff;aspect-ratio:1/1}
+.mapcard svg{width:100%;height:100%}
+.mapchip{position:absolute;display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:18px;background:rgba(255,255,255,.94);box-shadow:var(--sh);font-weight:800;font-size:14px;backdrop-filter:blur(8px)}
+.mapchip small{display:block;font-size:11px;color:var(--ink3);font-weight:700}
+.mc1{left:18px;top:18px}.mc2{right:18px;top:18px}
+.pulsebar{display:flex;gap:4px;margin-top:5px}.pulsebar i{width:18px;height:6px;border-radius:3px;background:#E6E2F5}
+.mapbanner{position:absolute;left:50%;bottom:22px;transform:translate(-50%,30px);opacity:0;padding:14px 22px;border-radius:22px;background:var(--forest);color:#fff;font-weight:800;font-size:16px;display:flex;align-items:center;gap:10px;box-shadow:0 20px 40px -16px rgba(14,53,39,.8);transition:opacity .5s,transform .6s cubic-bezier(.2,1.4,.4,1);white-space:nowrap}
+.mapbanner.on{opacity:1;transform:translate(-50%,0)}
+
+/* features bento */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;margin-top:56px}
+.card{position:relative;border-radius:var(--r);padding:28px;background:#fff;box-shadow:var(--sh);overflow:hidden;transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s}
+.card:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(15,26,20,.45)}
+.card h3{font-size:24px;letter-spacing:-.5px}
+.card p{color:var(--ink2);font-weight:500;margin-top:8px;font-size:15.5px}
+.c-radar{grid-column:span 3;background:linear-gradient(150deg,#16503D,#0E3527 60%,#08221A);color:#fff;min-height:330px}
+.c-radar p{color:rgba(255,255,255,.75)}
+.c-rarity{grid-column:span 3;background:var(--cream)}
+.c-fit,.c-lb,.c-team{grid-column:span 2}
+.c-cash{grid-column:span 6;display:grid;grid-template-columns:1.2fr 1fr;gap:20px;align-items:center;background:linear-gradient(120deg,#FFF4D9,#FBE7C2)}
+.radarviz{position:absolute;right:-60px;bottom:-60px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(198,244,50,.18) 0 30%,transparent 31%),repeating-radial-gradient(circle,transparent 0 38px,rgba(198,244,50,.18) 39px 40px)}
+.radarviz::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,rgba(198,244,50,0) 0deg,rgba(198,244,50,0) 280deg,rgba(198,244,50,.55) 360deg);animation:spinr 3.2s linear infinite}
+.radarviz i{position:absolute;width:14px;height:14px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 6px rgba(242,179,61,.25),0 0 18px var(--gold);animation:blip 3.2s ease-out infinite}
+@keyframes blip{0%,40%{transform:scale(0);opacity:0}50%{transform:scale(1.3);opacity:1}70%,100%{transform:scale(1);opacity:1}}
+.chests{display:flex;gap:10px;margin-top:22px}
+.chests div{flex:1;text-align:center;padding:12px 4px 10px;border-radius:18px;background:#fff;box-shadow:0 8px 20px -14px rgba(0,0,0,.4);animation:bob 4s ease-in-out infinite}
+.chests div:nth-child(2){animation-delay:-.8s}.chests div:nth-child(3){animation-delay:-1.6s}.chests div:nth-child(4){animation-delay:-2.4s}.chests div:nth-child(5){animation-delay:-3.2s}
+.chests svg{width:46px;height:42px;margin:0 auto}
+.chests b{display:block;font-size:11.5px;margin-top:6px}
+.ico{width:54px;height:54px;border-radius:18px;display:flex;align-items:center;justify-content:center;margin-bottom:18px;color:#fff}
+.podium{display:flex;align-items:flex-end;gap:8px;height:110px;margin-top:20px}
+.podium i{flex:1;border-radius:12px 12px 4px 4px;transform-origin:bottom;transform:scaleY(.1);transition:transform 1.2s cubic-bezier(.2,1.2,.3,1)}
+.in .podium i{transform:none}
+.flags{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.flags span{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:14px;background:#fff;font-weight:800;font-size:14px;box-shadow:0 6px 16px -12px rgba(0,0,0,.4)}
+.flags svg{width:24px;height:16px;border-radius:3px;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
+.coinstack{position:relative;height:220px}
+.coinstack svg{position:absolute;filter:drop-shadow(0 10px 14px rgba(160,100,10,.35));animation:coin 4s ease-in-out infinite}
+@keyframes coin{50%{transform:translateY(-16px) rotateY(180deg)}}
+
+/* app screens carousel */
+.screens{background:radial-gradient(800px 500px at 50% 0%,rgba(198,244,50,.12),transparent 60%),var(--deep);color:#fff;overflow:hidden}
+.screens::before{content:"";position:absolute;inset:0;background:var(--mud);opacity:.04}
+.screens .lead{color:rgba(255,255,255,.72);margin-inline:auto}
+.stage{position:relative;height:660px;margin-top:50px}
+.ph{position:absolute;left:50%;top:0;width:300px;height:650px;margin-left:-150px;border-radius:52px;padding:10px;background:linear-gradient(145deg,#3a3e44,#111316 45%,#2a2d31);box-shadow:inset 0 0 0 1.5px #5a5e64,0 50px 80px -30px rgba(0,0,0,.8);transition:transform .9s cubic-bezier(.2,.75,.2,1),opacity .9s,filter .9s;cursor:pointer}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:43px;background:#F3F5F0}
+.ph::after{content:"";position:absolute;left:50%;top:20px;width:86px;height:25px;margin-left:-43px;border-radius:14px;background:#000}
+.cap{text-align:center;margin-top:28px;min-height:60px}
+.cap b{display:block;font-size:22px;letter-spacing:-.4px}
+.cap span{color:rgba(255,255,255,.7);font-weight:500}
+.ctrls{display:flex;justify-content:center;align-items:center;gap:16px;margin-top:20px}
+.ctrls button.ar{width:50px;height:50px;border-radius:25px;background:rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;transition:background .3s}
+.ctrls button.ar:hover{background:var(--lime);color:var(--ink)}
+.dots{display:flex;gap:8px}.dots button{width:10px;height:10px;border-radius:5px;background:rgba(255,255,255,.25);transition:width .4s,background .4s}.dots button.on{width:34px;background:var(--lime)}
+
+/* hunt */
+.hunt{border-radius:44px;padding:64px;background:radial-gradient(500px 400px at 85% 20%,rgba(253,230,138,.45),transparent 60%),linear-gradient(135deg,#8B5CF6,#6D28D9 45%,#3B1A86);color:#fff;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;overflow:hidden;position:relative}
+.hunt::before{content:"";position:absolute;inset:0;background:var(--mud);opacity:.07}
+.hunt .eyebrow{color:#FDE68A}
+.cd{display:flex;gap:12px;margin-top:30px}
+.cd div{min-width:86px;padding:14px 10px;border-radius:20px;background:rgba(255,255,255,.12);text-align:center;backdrop-filter:blur(8px)}
+.cd b{display:block;font-size:38px;letter-spacing:-1px;font-variant-numeric:tabular-nums;line-height:1}
+.cd small{font-size:12px;font-weight:700;opacity:.75;letter-spacing:1px}
+.bigchest{position:relative;width:min(360px,100%);margin:0 auto}
+.bigchest .rays{position:absolute;inset:-30%;background:conic-gradient(from 0deg,rgba(253,230,138,0) 0 10deg,rgba(253,230,138,.35) 10deg 20deg,rgba(253,230,138,0) 20deg 40deg,rgba(253,230,138,.3) 40deg 50deg,rgba(253,230,138,0) 50deg 80deg,rgba(253,230,138,.35) 80deg 90deg,rgba(253,230,138,0) 90deg 130deg,rgba(253,230,138,.3) 130deg 140deg,rgba(253,230,138,0) 140deg 180deg,rgba(253,230,138,.35) 180deg 190deg,rgba(253,230,138,0) 190deg 240deg,rgba(253,230,138,.3) 240deg 250deg,rgba(253,230,138,0) 250deg 300deg,rgba(253,230,138,.35) 300deg 310deg,rgba(253,230,138,0) 310deg);border-radius:50%;-webkit-mask-image:radial-gradient(circle,#000 20%,transparent 70%);mask-image:radial-gradient(circle,#000 20%,transparent 70%);animation:spinr 30s linear infinite}
+.bigchest svg{position:relative;animation:bob 4s ease-in-out infinite}
+
+/* pricing */
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:56px;max-width:980px;margin-inline:auto}
+.plan{border-radius:34px;padding:38px;background:#fff;box-shadow:var(--sh);position:relative;overflow:hidden}
+.plan.pro{background:linear-gradient(150deg,#7C3AED,#5B21B6 55%,#3B1A86);color:#fff;box-shadow:0 40px 70px -30px rgba(91,33,182,.8)}
+.plan .price{font-size:58px;font-weight:800;letter-spacing:-2px;margin:10px 0 2px;line-height:1}
+.plan .price small{font-size:17px;letter-spacing:0;font-weight:700;opacity:.7}
+.plan ul{list-style:none;margin-top:24px;display:grid;gap:12px}
+.plan li{display:flex;gap:12px;font-weight:600;font-size:15.5px}
+.plan li svg{flex:none;margin-top:2px}
+.plan .tag{display:inline-flex;padding:6px 14px;border-radius:14px;font-weight:800;font-size:13px;letter-spacing:1px}
+.note{text-align:center;color:var(--ink3);font-size:13.5px;font-weight:600;max-width:760px;margin:26px auto 0}
+
+/* safety */
+.safe{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:56px}
+.safe .card{background:var(--cream)}
+.safe .ico{background:var(--forest)}
+
+/* cities */
+.cities{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:48px}
+.city{position:relative;border-radius:30px;padding:26px;min-height:200px;color:#fff;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;box-shadow:var(--sh);transition:transform .4s}
+.city:hover{transform:translateY(-6px) rotate(-.6deg)}
+.city::before{content:"";position:absolute;inset:0;background:var(--mud);opacity:.12}
+.city b{font-size:28px;letter-spacing:-.6px;position:relative}
+.city span{position:relative;font-weight:700;opacity:.8;font-size:14px}
+.city .pinx{position:absolute;right:22px;top:22px;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;animation:bob 4s ease-in-out infinite}
+
+/* faq */
+.faq{max-width:860px;margin:48px auto 0;display:grid;gap:12px}
+details{background:#fff;border-radius:22px;box-shadow:var(--sh);padding:0 26px;transition:background .3s}
+summary{list-style:none;cursor:pointer;padding:22px 0;font-weight:800;font-size:18px;display:flex;justify-content:space-between;gap:16px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary i{flex:none;width:34px;height:34px;border-radius:17px;background:var(--sand2);display:flex;align-items:center;justify-content:center;transition:transform .35s,background .3s;font-style:normal}
+details[open] summary i{transform:rotate(45deg);background:var(--lime)}
+details p{padding:0 0 22px;color:var(--ink2);font-weight:500}
+
+/* download */
+.dl{position:relative;border-radius:48px;overflow:hidden;background:var(--deep);color:#fff;display:grid;grid-template-columns:1fr 1fr;min-height:520px}
+.dl .txt{padding:70px;position:relative;z-index:2;display:flex;flex-direction:column;justify-content:center}
+.dl .pic{position:relative;overflow:hidden}
+.dl .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%;animation:push 16s ease-in-out infinite alternate}
+.dl .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--deep),transparent 40%)}
+
+footer{padding:70px 0 40px;color:var(--ink2)}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
+.foot h4{font-size:14px;letter-spacing:1.5px;text-transform:uppercase;color:var(--ink);margin-bottom:14px}
+.foot a{display:block;font-weight:600;margin:8px 0}
+.foot a:hover{color:var(--terra)}
+.foot a.logo{display:flex}
+.legal{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid rgba(15,26,20,.1);margin-top:50px;padding-top:24px;font-size:14px;font-weight:600}
+
+@media (max-width:1000px){
+ .links,.nav .btn{display:none}.burger{display:flex;align-items:center;justify-content:center}
+ .hero-grid,.how-grid,.hunt,.dl{grid-template-columns:1fr}
+ .hero{padding-top:110px}
+ .arch-wrap{width:min(420px,88%);margin-top:20px}
+ .f1{left:-14px}.f2{right:-12px}.f3{right:-8px}
+ .bento{grid-template-columns:1fr 1fr}.c-radar,.c-rarity,.c-cash{grid-column:span 2}.c-fit,.c-lb,.c-team{grid-column:span 1}.c-cash{grid-template-columns:1fr}
+ .safe,.cities{grid-template-columns:1fr 1fr}
+ .plans{grid-template-columns:1fr}
+ .hunt{padding:40px 28px}
+ .dl .txt{padding:44px 28px}.dl .pic{min-height:320px}.dl .pic::after{background:linear-gradient(0deg,var(--deep),transparent 50%)}
+ .foot{grid-template-columns:1fr 1fr}
+ .sec{padding:90px 0}
+}
+@media (max-width:600px){
+ .bento,.safe,.cities{grid-template-columns:1fr}.c-fit,.c-lb,.c-team,.c-radar,.c-rarity,.c-cash{grid-column:span 1}
+ .stage{height:560px}.ph{width:250px;height:540px;margin-left:-125px;border-radius:44px}.ph img{border-radius:36px}
+ .float{font-size:13px;padding:8px 12px 8px 8px}.float .ib{width:32px;height:32px}
+ .cd div{min-width:68px}.cd b{font-size:30px}
+ .store{height:56px}.store b{font-size:17px}
+ .step.on{transform:none}
+ .foot{grid-template-columns:1fr}
+}
+.menu{position:fixed;inset:0;z-index:150;background:var(--deep);color:#fff;display:flex;flex-direction:column;justify-content:center;gap:10px;padding:40px;transform:translateY(-100%);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.menu.open{transform:none}
+.menu a{font-size:38px;font-weight:800;letter-spacing:-1px}
+.menu .close{position:absolute;right:20px;top:18px;width:46px;height:46px;border-radius:23px;background:rgba(255,255,255,.12);font-size:22px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-apple" viewBox="0 0 24 24"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.4-.9-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.6-2.8 1.4-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.5 2.8-1.3z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M4 2.6c-.3.2-.5.6-.5 1.1v16.6c0 .5.2.9.5 1.1L13.6 12z" fill="#34A853"/><path d="M16.8 15.2L13.6 12 4 21.4c.4.3 1 .3 1.6 0z" fill="#EA4335"/><path d="M16.8 8.8L5.6 2.6C5 2.3 4.4 2.3 4 2.6l9.6 9.4z" fill="#4285F4"/><path d="M20.3 10.8l-3.5-2-3.2 3.2 3.2 3.2 3.5-2c1-.6 1-1.8 0-2.4z" fill="#FBBC05"/></symbol>
+  <symbol id="i-walk" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="4" r="2"/><path d="M13 7l-3 5 3 3v6M10 12l-3 1M13 9l3 3 3 1M10 15l-2 6"/></g></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></g></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-4.5"/></g></symbol>
+  <symbol id="i-radar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12l6-6"/></g></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15l2-6h12l2 6v4h-3v-2H7v2H4z"/><circle cx="7.5" cy="14.5" r="1"/><circle cx="16.5" cy="14.5" r="1"/></g></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="5" y="11" width="14" height="9" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></g></symbol>
+  <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 20h8M10 17h4" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.3-5.5 6.5-5.5s5.7 2 6.5 5.5"/><circle cx="17" cy="9" r="2.8"/><path d="M16 14.2c2.8.1 4.8 2 5.5 4.8"/></g></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><path d="M4 10h16v10H4zM3 7h18v3H3zM12 7v13M12 7c-2-4-6-3-5 0M12 7c2-4 6-3 5 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="logo" viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#0E3527"/><path d="M8.5 28.5L14.8 12 20 22.5 25.2 12l6.3 16.5" fill="none" stroke="#C6F432" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <!-- treasure chest: lid in <g class="lid"> -->
+  <symbol id="chest" viewBox="0 0 200 184">
+   <defs><linearGradient id="cw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B0652C"/><stop offset="1" stop-color="#6A3312"/></linearGradient><linearGradient id="cg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C98418"/><stop offset=".42" stop-color="#FFEBA6"/><stop offset=".6" stop-color="#F5C04A"/><stop offset="1" stop-color="#B9760F"/></linearGradient><linearGradient id="cv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFEDB0"/><stop offset=".5" stop-color="#F2B437"/><stop offset="1" stop-color="#B9760F"/></linearGradient><linearGradient id="cl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D07B3A"/><stop offset="1" stop-color="#8E471A"/></linearGradient></defs>
+   <ellipse cx="100" cy="172" rx="78" ry="10" fill="#000" opacity=".18"/>
+   <rect x="26" y="92" width="148" height="74" rx="16" fill="url(#cw)"/><path d="M26 118h148M26 142h148" stroke="#5A2A0E" stroke-opacity=".35" stroke-width="2"/>
+   <rect x="48" y="92" width="16" height="74" fill="url(#cv)"/><rect x="136" y="92" width="16" height="74" fill="url(#cv)"/><rect x="26" y="156" width="148" height="10" rx="5" fill="url(#cg)"/>
+   <path d="M26 96C26 38 174 38 174 96Z" fill="url(#cl)"/><path d="M48 95C48 52 56 46 64 44v51zM152 95c0-43-8-49-16-51v51z" fill="url(#cv)"/><path d="M44 66c14-16 46-20 68-19" stroke="#fff" stroke-opacity=".32" stroke-width="5" stroke-linecap="round" fill="none"/><rect x="22" y="86" width="156" height="14" rx="7" fill="url(#cg)"/>
+   <rect x="84" y="84" width="32" height="38" rx="10" fill="url(#cv)"/><circle cx="100" cy="102" r="10" fill="#3B82F6"/><circle cx="96.5" cy="98.5" r="2.6" fill="#fff" opacity=".9"/>
+  </symbol>
+  <symbol id="coin" viewBox="0 0 24 24"><defs><linearGradient id="cn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE38A"/><stop offset=".55" stop-color="#F5B82E"/><stop offset="1" stop-color="#C98515"/></linearGradient></defs><circle cx="12" cy="12" r="11" fill="url(#cn)"/><circle cx="12" cy="12" r="8" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.2"/><path d="M7.8 15.5L9.9 9l2.1 4.2L14.1 9l2.1 6.5" fill="none" stroke="#8A5A08" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="f-ng" viewBox="0 0 3 2"><rect width="3" height="2" fill="#fff"/><rect width="1" height="2" fill="#008751"/><rect x="2" width="1" height="2" fill="#008751"/></symbol>
+  <symbol id="f-gh" viewBox="0 0 3 2"><rect width="3" height="2" fill="#006B3F"/><rect width="3" height="1.333" fill="#FCD116"/><rect width="3" height=".667" fill="#CE1126"/><path d="M1.5.78l.09.27h.28l-.23.17.09.27-.23-.17-.23.17.09-.27-.23-.17h.28z"/></symbol>
+  <symbol id="f-ke" viewBox="0 0 3 2"><rect width="3" height="2" fill="#fff"/><rect width="3" height=".6"/><rect y=".73" width="3" height=".54" fill="#BB0000"/><rect y="1.4" width="3" height=".6" fill="#006600"/><ellipse cx="1.5" cy="1" rx=".22" ry=".42" fill="#BB0000" stroke="#000" stroke-width=".04"/></symbol>
+ </defs>
+</svg>
+
+<header id="top">
+ <div class="wrap nav">
+  <a class="logo" href="#main" aria-label="MOVATREX home"><svg width="40" height="40"><use href="#logo"/></svg><span>MOVATRE<em>X</em></span></a>
+  <nav class="links" aria-label="Main">
+   <a href="#how">How it works</a><a href="#features">Features</a><a href="#app">The app</a><a href="#premium">Premium</a><a href="#safety">Safety</a><a href="#faq">FAQ</a>
+  </nav>
+  <a class="btn lime" href="#download">Get the app <svg width="18" height="18"><use href="#i-arrow"/></svg></a>
+  <button class="burger" aria-label="Open menu" aria-controls="menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
+ </div>
+</header>
+<nav class="menu" id="menu" aria-label="Mobile">
+ <button class="close" aria-label="Close menu">✕</button>
+ <a href="#how">How it works</a><a href="#features">Features</a><a href="#app">The app</a><a href="#premium">Premium</a><a href="#safety">Safety</a><a href="#faq">FAQ</a>
+ <a class="btn lime" href="#download" style="font-size:18px;align-self:flex-start;margin-top:20px">Get the app</a>
+</nav>
+
+<main id="main">
+<!-- ============ HERO ============ -->
+<section class="hero" aria-labelledby="h1">
+ <div class="wrap hero-grid">
+  <div>
+   <span class="pill"><i>New</i>Launching in Lagos · Abuja · Port Harcourt · Enugu</span>
+   <h1 id="h1"><span class="w">Walk.</span> <span class="w">Explore.</span> <span class="w">Discover.</span> <span class="w earn">Earn.</span></h1>
+   <p class="lead">MOVATREX turns your everyday walk into a real-world treasure hunt. Every 1,000 verified steps charges your Treasure Radar. Scan, find hidden treasures near you, and collect rewards on the way.</p>
+   <div class="cta">
+    <a class="store" data-store="ios" href="#download" aria-label="Download MOVATREX on the App Store"><svg width="30" height="30"><use href="#i-apple"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
+    <a class="store light" data-store="android" href="#download" aria-label="Get MOVATREX on Google Play"><svg width="28" height="28"><use href="#i-play"/></svg><span><small>Get it on</small><b>Google Play</b></span></a>
+   </div>
+   <div class="trust"><span><svg width="18" height="18"><use href="#i-check"/></svg>Free to play</span><span><svg width="18" height="18"><use href="#i-check"/></svg>Verified, fair steps</span><span><svg width="18" height="18"><use href="#i-check"/></svg>Safe, approved places</span></div>
+  </div>
+
+  <div class="arch-wrap" id="arch">
+   <div class="arch-ring" aria-hidden="true"></div>
+   <div class="arch" role="img" aria-label="Two explorers in MOVATREX kit on a hilltop at golden hour, looking out over the city along a glowing route that leads to a treasure chest">
+    <div class="layer" data-depth="6"><img class="photo" src="assets/hilltop-city.webp" alt="" width="941" height="1672" fetchpriority="high"></div>
+    <div class="layer" data-depth="12">
+     <svg class="route" viewBox="0 0 480 660" aria-hidden="true">
+      <defs><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+       <linearGradient id="rg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#E4FF7A"/><stop offset="1" stop-color="#C6F432"/></linearGradient></defs>
+      <path id="hroute" d="M470 668C420 628 344 612 384 566S486 512 424 468 330 418 386 380 444 334 398 304 362 270 376 250" fill="none" stroke="#C6F432" stroke-width="16" stroke-linecap="round" opacity=".55" filter="url(#glow)"/>
+      <path d="M470 668C420 628 344 612 384 566S486 512 424 468 330 418 386 380 444 334 398 304 362 270 376 250" fill="none" stroke="url(#rg)" stroke-width="5" stroke-linecap="round"/>
+      <path id="hflow" d="M470 668C420 628 344 612 384 566S486 512 424 468 330 418 386 380 444 334 398 304 362 270 376 250" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="2 22"/>
+      <circle id="hspark" r="7" fill="#fff" filter="url(#glow)"/>
+      <g id="pin1" transform="translate(452 420)"><path d="M0 0C0 0-17-17-17-30a17 17 0 0 1 34 0C17-17 0 0 0 0z" fill="rgba(14,53,39,.85)" stroke="#C6F432" stroke-width="2.5"/><g transform="translate(-9 -39) scale(.75)" color="#FFD34D"><use href="#i-trophy" width="24" height="24"/></g></g>
+      <g id="pin2" transform="translate(338 352)"><path d="M0 0C0 0-17-17-17-30a17 17 0 0 1 34 0C17-17 0 0 0 0z" fill="rgba(14,53,39,.85)" stroke="#C6F432" stroke-width="2.5"/><g transform="translate(-9 -39) scale(.75)" color="#C6F432"><use href="#i-gift" width="24" height="24"/></g></g>
+      <ellipse id="hring" cx="376" cy="252" rx="30" ry="9" fill="none" stroke="#FFD34D" stroke-width="2.5"/>
+      <circle cx="376" cy="232" r="46" fill="#FFD66B" opacity=".45" filter="url(#glow)"/>
+      <g transform="translate(350 206)"><g id="hchest"><use href="#chest" width="52" height="48"/></g></g>
+      <g id="hcoins"></g>
+     </svg>
+    </div>
+    <div class="layer" data-depth="20"><img class="couple" src="assets/explorers.webp" alt="" width="906" height="1001"></div>
+   </div>
+   <div class="float f1"><span class="ib" style="background:linear-gradient(135deg,#34D399,#16A34A)"><svg width="20" height="20"><use href="#i-walk"/></svg></span><span><small>Steps today</small><span id="hsteps">4,760</span></span></div>
+   <div class="float f2"><span class="ib" style="background:linear-gradient(135deg,#FBBF24,#D97706)"><svg width="20" height="20"><use href="#i-pin"/></svg></span><span><small>Rare treasure</small><span id="hdist">240 m away</span></span></div>
+   <div class="float f3 toast" id="htoast" style="opacity:0;transform:translateY(16px) scale(.9)"><span class="ib" style="background:linear-gradient(135deg,#9B87FF,#6046F5)"><svg width="20" height="20"><use href="#i-radar"/></svg></span><span><small>1,000 verified steps</small>Radar pulse charged</span></div>
+  </div>
+ </div>
+</section>
+<div class="kente" aria-hidden="true"></div>
+
+<div class="marquee" aria-hidden="true"><div class="track">
+ <span>Walk</span><span class="hl">Explore</span><span>Discover</span><span class="hl">Earn</span><span>Lagos</span><span>Abuja</span><span>Port Harcourt</span><span>Enugu</span><span>Grand Hunt</span><span class="hl">FitHubs</span>
+ <span>Walk</span><span class="hl">Explore</span><span>Discover</span><span class="hl">Earn</span><span>Lagos</span><span>Abuja</span><span>Port Harcourt</span><span>Enugu</span><span>Grand Hunt</span><span class="hl">FitHubs</span>
+</div></div>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="sec" id="how" aria-labelledby="how-h">
+ <div class="wrap">
+  <span class="eyebrow rv">How it works</span>
+  <h2 id="how-h" class="rv d1" style="margin-top:14px;max-width:820px">Your walk is the game. Every step brings treasure closer.</h2>
+  <div class="how-grid">
+   <div class="steps" role="tablist" aria-label="How MOVATREX works">
+    <button class="step on rv" role="tab" data-s="0"><span class="n">01</span><span><h3>Walk to charge</h3><p>Every 1,000 verified steps fills one Treasure Radar pulse.</p></span><span class="bar"><i></i></span></button>
+    <button class="step rv d1" role="tab" data-s="1"><span class="n">02</span><span><h3>Scan your area</h3><p>Spend a pulse and the Radar reveals hidden treasures around you.</p></span><span class="bar"><i></i></span></button>
+    <button class="step rv d2" role="tab" data-s="2"><span class="n">03</span><span><h3>Get warmer</h3><p>Treasures show as an area, never the exact spot. Walk there and the app tells you when you're getting warmer.</p></span><span class="bar"><i></i></span></button>
+    <button class="step rv d3" role="tab" data-s="3"><span class="n">04</span><span><h3>Claim and earn</h3><p>Stand on the exact spot to claim it. Points, badges and sponsor vouchers are yours.</p></span><span class="bar"><i></i></span></button>
+   </div>
+   <div class="mapcard rv d2" aria-label="Animated map: a walker's footsteps follow a route to a treasure chest">
+    <svg id="map" viewBox="0 0 600 600" role="img" aria-label="A walker on a street map charges the radar, scans, walks to a treasure and opens it">
+     <defs>
+      <radialGradient id="sweep" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#C6F432" stop-opacity=".0"/><stop offset=".85" stop-color="#9BD41C" stop-opacity=".18"/><stop offset="1" stop-color="#9BD41C" stop-opacity=".35"/></radialGradient>
+      <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-opacity=".25"/></filter>
+     </defs>
+     <rect width="600" height="600" fill="#F1F3F4"/>
+     <path d="M372 0h228v190C520 210 440 160 372 120z" fill="#AEDBF7"/>
+     <path d="M70 330h170v150H70z" fill="#CDEBD0"/><path d="M70 330h170v150H70z" fill="none" stroke="#7CB518" stroke-width="2.5" stroke-dasharray="8 6"/>
+     <g fill="#E3E6EA" stroke="#D9DDE2">
+      <rect x="18" y="18" width="96" height="70" rx="6"/><rect x="138" y="18" width="70" height="70" rx="6"/><rect x="232" y="18" width="100" height="70" rx="6"/>
+      <rect x="18" y="128" width="96" height="80" rx="6"/><rect x="138" y="128" width="110" height="80" rx="6"/><rect x="270" y="150" width="80" height="58" rx="6"/>
+      <rect x="18" y="246" width="96" height="56" rx="6"/><rect x="138" y="246" width="110" height="56" rx="6"/><rect x="270" y="246" width="96" height="56" rx="6"/><rect x="390" y="230" width="96" height="72" rx="6"/><rect x="508" y="230" width="76" height="72" rx="6"/>
+      <rect x="270" y="340" width="96" height="66" rx="6"/><rect x="390" y="340" width="96" height="66" rx="6"/><rect x="508" y="340" width="76" height="66" rx="6"/>
+      <rect x="18" y="510" width="96" height="74" rx="6"/><rect x="138" y="510" width="102" height="74" rx="6"/><rect x="270" y="440" width="96" height="60" rx="6"/><rect x="270" y="520" width="96" height="64" rx="6"/><rect x="390" y="440" width="96" height="144" rx="6"/><rect x="508" y="440" width="76" height="144" rx="6"/>
+     </g>
+     <g stroke="#DADCE0" stroke-width="16" stroke-linecap="round"><path d="M0 108h600M0 226h600M0 322h600M0 422h600M0 498h600M124 0v600M258 0v600M378 0v600M496 0v600"/></g>
+     <g stroke="#fff" stroke-width="12" stroke-linecap="round"><path d="M0 108h600M0 226h600M0 322h600M0 422h600M0 498h600M124 0v600M258 0v600M378 0v600M496 0v600"/></g>
+     <path d="M0 226h600" stroke="#FDE293" stroke-width="12"/>
+     <text x="150" y="410" font-size="13" font-weight="800" fill="#2E6B12" font-family="Jakarta,sans-serif">Greenway Park</text>
+     <text x="420" y="60" font-size="13" font-weight="800" fill="#2B6CB0" font-family="Jakarta,sans-serif" opacity=".8">Lagoon</text>
+     <path id="mroute" d="M124 580V422h134V322h120V226" fill="none"/>
+     <path id="mroute2" d="M378 226h118V150" fill="none"/>
+     <path id="mnav" d="M378 226h118V150" fill="none" stroke="#1A73E8" stroke-width="7" stroke-linecap="round" stroke-dasharray="1 14" opacity="0"/>
+     <circle id="mscan" cx="378" cy="226" r="0" fill="url(#sweep)" stroke="#9BD41C" stroke-width="2" opacity="0"/>
+     <g id="mfeet"></g>
+     <g id="mpins"></g>
+     <g id="mwalker" filter="url(#sh)"><circle r="26" fill="#1A73E8" opacity=".14" id="mhalo"/><path id="mcone" d="M0 0L-15-38A40 40 0 0 1 15-38Z" fill="#1A73E8" opacity=".18"/><circle r="11" fill="#1A73E8" stroke="#fff" stroke-width="4"/></g>
+     <g id="mcoins"></g>
+    </svg>
+    <div class="mapchip mc1"><svg width="22" height="22" style="color:#16A34A"><use href="#i-walk"/></svg><span><small>Verified steps</small><span id="msteps">0</span></span></div>
+    <div class="mapchip mc2"><svg width="22" height="22" style="color:#6046F5"><use href="#i-radar"/></svg><span><small>Radar energy</small><span class="pulsebar" id="mpulse"><i></i><i></i><i></i><i></i><i></i></span></span></div>
+    <div class="mapbanner" id="mbanner"><svg width="22" height="22"><use href="#coin"/></svg><span>Rare treasure found · +50 points · sponsor voucher</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- ============ FEATURES ============ -->
+<section class="sec" id="features" aria-labelledby="feat-h" style="padding-top:20px">
+ <div class="wrap">
+  <span class="eyebrow rv">Features</span>
+  <h2 id="feat-h" class="rv d1" style="margin-top:14px;max-width:860px">More than a step counter. A whole world to explore.</h2>
+  <div class="bento">
+   <article class="card c-radar rv">
+    <div class="radarviz" aria-hidden="true"><i style="left:38%;top:30%"></i><i style="left:62%;top:58%;animation-delay:.9s"></i><i style="left:30%;top:66%;animation-delay:1.8s"></i></div>
+    <div class="ico" style="background:rgba(198,244,50,.18);color:var(--lime)"><svg width="28" height="28"><use href="#i-radar"/></svg></div>
+    <h3>Treasure Radar</h3>
+    <p style="max-width:300px">Your steps power the Radar. One pulse sweeps 500 m around you and reveals what's hidden on the map.</p>
+   </article>
+   <article class="card c-rarity rv d1">
+    <h3>Five kinds of treasure</h3>
+    <p>Common and Rare chests turn up anywhere on your walk. Epic, Legendary and Mythical treasures hide at FitHubs and partner venues, with vouchers, merchandise and event tickets inside.</p>
+    <div class="chests">
+     <div><svg viewBox="0 0 200 184" style="filter:sepia(.35) saturate(.9)"><use href="#chest"/></svg><b style="color:#9A5B23">Common</b></div>
+     <div><svg viewBox="0 0 200 184" style="filter:hue-rotate(195deg) saturate(1.3)"><use href="#chest"/></svg><b style="color:#2563EB">Rare</b></div>
+     <div><svg viewBox="0 0 200 184" style="filter:hue-rotate(250deg) saturate(1.3)"><use href="#chest"/></svg><b style="color:#9333EA">Epic</b></div>
+     <div><svg viewBox="0 0 200 184" style="filter:saturate(1.5) brightness(1.12)"><use href="#chest"/></svg><b style="color:#D97706">Legendary</b></div>
+     <div><svg viewBox="0 0 200 184" style="filter:hue-rotate(160deg) saturate(1.2) brightness(1.2)"><use href="#chest"/></svg><b style="color:#0F9F8F">Mythical</b></div>
+    </div>
+   </article>
+   <article class="card c-fit rv">
+    <div class="ico" style="background:linear-gradient(135deg,#7CB518,#2E8B3E)"><svg width="26" height="26"><use href="#i-pin"/></svg></div>
+    <h3>FitHubs</h3>
+    <p>Approved parks, trails and gyms with exclusive treasures, location missions and group walks.</p>
+   </article>
+   <article class="card c-lb rv d1">
+    <div class="ico" style="background:linear-gradient(135deg,#FBBF24,#D97706)"><svg width="26" height="26"><use href="#i-trophy"/></svg></div>
+    <h3>Leaderboards</h3>
+    <p>Rise through your city, your state and the nation. Ranked on verified steps only.</p>
+    <div class="podium" aria-hidden="true"><i style="height:62%;background:linear-gradient(#CBD5E1,#94A3B8)"></i><i style="height:100%;background:linear-gradient(#FDE68A,#F59E0B);transition-delay:.15s"></i><i style="height:44%;background:linear-gradient(#FDBA74,#C2410C);transition-delay:.3s"></i></div>
+   </article>
+   <article class="card c-team rv d2">
+    <div class="ico" style="background:linear-gradient(135deg,#A78BFA,#6D28D9)"><svg width="26" height="26"><use href="#i-users"/></svg></div>
+    <h3>Friends and teams</h3>
+    <p>Walk together toward shared goals, take on community challenges, and invite your friends.</p>
+   </article>
+   <article class="card c-cash rv">
+    <div>
+     <span class="eyebrow">Rewards</span>
+     <h3 style="font-size:clamp(28px,3.4vw,40px);margin-top:12px">Rewards that speak your currency</h3>
+     <p style="max-width:520px">Collect movement points, badges and sponsor vouchers from your first walk. Cash rewards arrive in your local currency, with clear, published rules. Only verified steps count, so it's fair for everyone.</p>
+     <div class="flags"><span><svg viewBox="0 0 3 2"><use href="#f-ng"/></svg>Nigeria · ₦ NGN</span><span><svg viewBox="0 0 3 2"><use href="#f-gh"/></svg>Ghana · ₵ GHS</span><span><svg viewBox="0 0 3 2"><use href="#f-ke"/></svg>Kenya · KSh KES</span></div>
+    </div>
+    <div class="coinstack" aria-hidden="true">
+     <svg width="120" height="120" style="left:20%;top:20%"><use href="#coin"/></svg>
+     <svg width="80" height="80" style="left:58%;top:8%;animation-delay:-1.2s"><use href="#coin"/></svg>
+     <svg width="64" height="64" style="left:64%;top:58%;animation-delay:-2.4s"><use href="#coin"/></svg>
+     <svg width="48" height="48" style="left:8%;top:62%;animation-delay:-3s"><use href="#coin"/></svg>
+    </div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<!-- ============ APP SCREENS ============ -->
+<section class="sec screens" id="app" aria-labelledby="app-h">
+ <div class="wrap" style="position:relative;text-align:center">
+  <span class="eyebrow rv" style="color:var(--gold)">The app</span>
+  <h2 id="app-h" class="rv d1" style="margin-top:14px">Beautifully simple. Seriously fun.</h2>
+  <p class="lead rv d2" style="margin-top:16px">A light, glanceable design built for bright African days, with the treasure hunt one tap away.</p>
+  <div class="stage" id="stage" aria-roledescription="carousel" aria-label="App screens"></div>
+  <div class="cap" aria-live="polite"><b id="capt"></b><span id="capd"></span></div>
+  <div class="ctrls"><button class="ar" id="prev" aria-label="Previous screen"><svg width="20" height="20" style="transform:rotate(180deg)"><use href="#i-arrow"/></svg></button><div class="dots" id="dots"></div><button class="ar" id="next" aria-label="Next screen"><svg width="20" height="20"><use href="#i-arrow"/></svg></button></div>
+ </div>
+</section>
+<div class="kente" aria-hidden="true"></div>
+
+<!-- ============ GRAND HUNT ============ -->
+<section class="sec" id="hunt" aria-labelledby="hunt-h">
+ <div class="wrap">
+  <div class="hunt rv">
+   <div style="position:relative">
+    <span class="eyebrow">Every month</span>
+    <h2 id="hunt-h" style="margin-top:14px">The Grand Treasure Hunt</h2>
+    <p class="lead" style="color:rgba(255,255,255,.82);margin-top:16px">Qualify through verified walking, then follow the clues: puzzles, check-ins at approved places and walking targets. Published rules, verified winners, real prizes.</p>
+    <div class="cd" aria-label="Time until the next Grand Hunt"><div><b id="cd-d">00</b><small>DAYS</small></div><div><b id="cd-h">00</b><small>HRS</small></div><div><b id="cd-m">00</b><small>MIN</small></div><div><b id="cd-s">00</b><small>SEC</small></div></div>
+   </div>
+   <div class="bigchest" aria-hidden="true"><div class="rays"></div><svg viewBox="0 0 200 184"><use href="#chest"/></svg></div>
+  </div>
+ </div>
+</section>
+
+<!-- ============ PREMIUM ============ -->
+<section class="sec" id="premium" aria-labelledby="prem-h" style="padding-top:20px">
+ <div class="wrap" style="text-align:center">
+  <span class="eyebrow rv">Membership</span>
+  <h2 id="prem-h" class="rv d1" style="margin-top:14px">Free forever. Premium if you want more.</h2>
+  <div class="plans" style="text-align:left">
+   <div class="plan rv">
+    <span class="tag" style="background:var(--sand2);color:var(--ink2)">FREE</span>
+    <div class="price">₦0 <small>always free</small></div>
+    <p style="color:var(--ink2);font-weight:600">The essential MOVATREX experience.</p>
+    <ul>
+     <li><svg width="20" height="20" style="color:#16A34A"><use href="#i-check"/></svg>Earn rewards through verified walking</li>
+     <li><svg width="20" height="20" style="color:#16A34A"><use href="#i-check"/></svg>Discover GPS treasures with the Radar</li>
+     <li><svg width="20" height="20" style="color:#16A34A"><use href="#i-check"/></svg>Public walking missions and competitions</li>
+     <li><svg width="20" height="20" style="color:#16A34A"><use href="#i-check"/></svg>Selected community treasure hunts</li>
+     <li><svg width="20" height="20" style="color:#16A34A"><use href="#i-check"/></svg>Standard leaderboard, badges and basic stats</li>
+     <li><svg width="20" height="20" style="color:#16A34A"><use href="#i-check"/></svg>Connect with other walkers</li>
+    </ul>
+    <a class="btn" href="#download" style="margin-top:28px;background:var(--forest);color:#fff">Start free</a>
+   </div>
+   <div class="plan pro rv d1">
+    <span class="tag" style="background:#FDE68A;color:#4C1D95">PREMIUM · BEST VALUE</span>
+    <div class="price">₦1,500 <small>/ month</small></div>
+    <p style="color:rgba(255,255,255,.8);font-weight:600">Everything in Free, plus:</p>
+    <ul>
+     <li><svg width="20" height="20" style="color:#FDE68A"><use href="#i-check"/></svg>Exclusive treasure hunts</li>
+     <li><svg width="20" height="20" style="color:#FDE68A"><use href="#i-check"/></svg>More daily discovery opportunities</li>
+     <li><svg width="20" height="20" style="color:#FDE68A"><use href="#i-check"/></svg>Exclusive missions and premium competitions</li>
+     <li><svg width="20" height="20" style="color:#FDE68A"><use href="#i-check"/></svg>Advanced walking analytics</li>
+     <li><svg width="20" height="20" style="color:#FDE68A"><use href="#i-check"/></svg>Exclusive badges, titles and early event access</li>
+     <li><svg width="20" height="20" style="color:#FDE68A"><use href="#i-check"/></svg>No ads</li>
+    </ul>
+    <a class="btn lime" href="#download" style="margin-top:28px">Go Premium</a>
+   </div>
+  </div>
+  <p class="note rv">Prices shown for Nigeria; the app shows prices in your local currency. Premium adds experiences, not rank: leaderboards count verified steps only. Cash-convertible rewards and prizes depend on verified activity, eligibility, prize funding and the MOVATREX terms; Premium does not guarantee cash earnings or prizes.</p>
+ </div>
+</section>
+
+<!-- ============ SAFETY ============ -->
+<section class="sec" id="safety" aria-labelledby="safe-h" style="padding-top:20px">
+ <div class="wrap">
+  <span class="eyebrow rv">Safety first, fair play always</span>
+  <h2 id="safe-h" class="rv d1" style="margin-top:14px;max-width:820px">No reward is worth a risk. We built it that way.</h2>
+  <div class="safe">
+   <article class="card rv"><div class="ico"><svg width="26" height="26"><use href="#i-car"/></svg></div><h3>Never while driving</h3><p>At vehicle speed the app pauses. Steps in cars and buses never count.</p></article>
+   <article class="card rv d1"><div class="ico"><svg width="26" height="26"><use href="#i-pin"/></svg></div><h3>Safe places only</h3><p>No treasures on roads, building sites or private land. After dark, only lit, approved places.</p></article>
+   <article class="card rv d2"><div class="ico"><svg width="26" height="26"><use href="#i-shield"/></svg></div><h3>Fair for everyone</h3><p>Steps are verified against your phone's sensors and GPS. Cheats are caught, and decisions can be appealed.</p></article>
+   <article class="card rv d3"><div class="ico"><svg width="26" height="26"><use href="#i-lock"/></svg></div><h3>Your privacy</h3><p>Your exact location is never shown to other players. Parents approve teen accounts.</p></article>
+  </div>
+ </div>
+</section>
+
+<!-- ============ CITIES ============ -->
+<section class="sec" id="cities" aria-labelledby="city-h" style="padding-top:20px">
+ <div class="wrap">
+  <span class="eyebrow rv">Launching first in Nigeria</span>
+  <h2 id="city-h" class="rv d1" style="margin-top:14px">Treasure is waiting in your city.</h2>
+  <div class="cities">
+   <div class="city rv" style="background:linear-gradient(150deg,#C2562B,#7A2E12)"><span class="pinx"><svg width="22" height="22"><use href="#i-pin"/></svg></span><span>Lagos State</span><b>Lagos</b></div>
+   <div class="city rv d1" style="background:linear-gradient(150deg,#16503D,#08221A)"><span class="pinx" style="animation-delay:-1s"><svg width="22" height="22"><use href="#i-pin"/></svg></span><span>FCT</span><b>Abuja</b></div>
+   <div class="city rv d2" style="background:linear-gradient(150deg,#6D4AFF,#3B1A86)"><span class="pinx" style="animation-delay:-2s"><svg width="22" height="22"><use href="#i-pin"/></svg></span><span>Rivers State</span><b>Port Harcourt</b></div>
+   <div class="city rv d3" style="background:linear-gradient(150deg,#D99A22,#8A5A08)"><span class="pinx" style="animation-delay:-3s"><svg width="22" height="22"><use href="#i-pin"/></svg></span><span>Enugu State</span><b>Enugu</b></div>
+  </div>
+ </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="sec" id="faq" aria-labelledby="faq-h" style="padding-top:20px">
+ <div class="wrap" style="text-align:center">
+  <span class="eyebrow rv">Questions</span>
+  <h2 id="faq-h" class="rv d1" style="margin-top:14px">Good to know</h2>
+  <div class="faq" style="text-align:left">
+   <details class="rv"><summary>Is MOVATREX free?<i>+</i></summary><p>Yes. The free plan lets you earn rewards through verified walking, discover treasures, join public missions and competitions, and earn badges. Premium (₦1,500 a month in Nigeria) adds exclusive hunts and missions, more daily discoveries, advanced stats and no ads.</p></details>
+   <details class="rv"><summary>How does the Treasure Radar work?<i>+</i></summary><p>Every 1,000 verified steps charges one Radar pulse. Spend a pulse to scan around you. Hidden treasures show up as areas on the map, such as a mall or a park. Walk there and the app tells you when you're getting warmer, until you reach the exact spot and claim it.</p></details>
+   <details class="rv"><summary>Which phones does MOVATREX work on?<i>+</i></summary><p>iPhone and Android. Steps come from Apple Health on iPhone and Health Connect on Android (including Samsung Health), checked against your phone's own sensors.</p></details>
+   <details class="rv"><summary>Where can I play?<i>+</i></summary><p>MOVATREX launches in Lagos, Abuja, Port Harcourt and Enugu, with more cities to follow. Treasures only appear in safe, public, approved places.</p></details>
+   <details class="rv"><summary>How do rewards and cash work?<i>+</i></summary><p>You earn movement points, badges, collectibles and sponsor vouchers from day one. Cash rewards in your local currency arrive in a later phase and follow published eligibility rules. Only verified activity earns rewards.</p></details>
+   <details class="rv"><summary>Is it safe?<i>+</i></summary><p>Safety comes before rewards. The app pauses in vehicles, treasures never appear on roads, building sites or private land, and after dark only lit, approved places show treasures. Your exact location is never shown to other players.</p></details>
+   <details class="rv"><summary>What is the monthly Grand Hunt?<i>+</i></summary><p>Each month, explorers who qualify through verified walking follow a series of clues: puzzles, check-ins and walking targets. Winners are verified before prizes are released.</p></details>
+  </div>
+ </div>
+</section>
+
+<!-- ============ DOWNLOAD ============ -->
+<section class="sec" id="download" aria-labelledby="dl-h" style="padding-top:20px">
+ <div class="wrap">
+  <div class="dl rv">
+   <div class="txt">
+    <span class="eyebrow" style="color:var(--gold)">Get the app</span>
+    <h2 id="dl-h" style="margin-top:14px">Your next walk could find treasure.</h2>
+    <p class="lead" style="color:rgba(255,255,255,.75);margin-top:16px">Download MOVATREX free on iPhone and Android. Your world. Your movement. Your rewards.</p>
+    <div class="cta">
+     <a class="store light" data-store="ios" href="#download" aria-label="Download MOVATREX on the App Store"><svg width="30" height="30"><use href="#i-apple"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
+     <a class="store light" data-store="android" href="#download" aria-label="Get MOVATREX on Google Play"><svg width="28" height="28"><use href="#i-play"/></svg><span><small>Get it on</small><b>Google Play</b></span></a>
+    </div>
+   </div>
+   <div class="pic"><img src="assets/explorers.webp" alt="Two MOVATREX explorers in branded kit seen from behind" width="906" height="1001" loading="lazy" style="object-fit:contain;object-position:50% 100%;inset:auto 0 0 auto;width:90%;height:auto;left:10%;z-index:1;animation:breathe 5.5s ease-in-out infinite"><img src="assets/hilltop-city.webp" alt="" width="941" height="1672" loading="lazy"></div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="foot">
+   <div><a class="logo" href="#main" style="color:var(--ink)"><svg width="40" height="40"><use href="#logo"/></svg><span>MOVATRE<em style="color:#2E8B3E">X</em></span></a><p style="margin-top:14px;max-width:320px;font-weight:500">The walking app that turns every step into a treasure hunt. Your world. Your movement. Your rewards.</p></div>
+   <div><h4>Explore</h4><a href="#how">How it works</a><a href="#features">Features</a><a href="#hunt">Grand Hunt</a><a href="#premium">Premium</a></div>
+   <div><h4>Trust</h4><a href="#safety">Safety</a><a href="#faq">FAQ</a><a href="#" data-link="terms">Terms of use</a><a href="#" data-link="privacy">Privacy policy</a></div>
+   <div><h4>Partners</h4><a href="#" data-link="partners">Sponsor a FitHub</a><a href="#" data-link="partners">Brand partnerships</a><a href="#" data-link="partners">Corporate wellness</a><a href="#" data-link="contact">Contact</a></div>
+  </div>
+  <div class="legal"><span>© <span id="yr">2026</span> MOVATREX. All rights reserved.</span><span>Walk. Explore. Discover. Earn.</span></div>
+ </div>
+ <div class="kente" aria-hidden="true" style="margin-top:30px"></div>
+</footer>
+
+<script>
+/* ===== Site settings: replace with the live store URLs when the apps are published ===== */
+const STORE={ios:'',android:''};
+document.querySelectorAll('[data-store]').forEach(a=>{const u=STORE[a.dataset.store];if(u){a.href=u;a.target='_blank';a.rel='noopener'}});
+document.getElementById('yr').textContent=new Date().getFullYear();
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=s=>document.querySelector(s);
+const ease=x=>1-Math.pow(1-x,3), clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const NS='http://www.w3.org/2000/svg';
+const el=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e};
+
+/* header + mobile menu */
+const hdr=$('header');addEventListener('scroll',()=>hdr.classList.toggle('solid',scrollY>40),{passive:true});
+const menu=$('#menu'),burger=$('.burger');
+const setMenu=o=>{menu.classList.toggle('open',o);burger.setAttribute('aria-expanded',o)};
+burger.onclick=()=>setMenu(true);menu.querySelector('.close').onclick=()=>setMenu(false);menu.querySelectorAll('a').forEach(a=>a.onclick=()=>setMenu(false));
+
+/* reveal on scroll */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(n=>io.observe(n));
+
+/* ===== hero: parallax tilt, flowing route, counters, chest that opens ===== */
+const arch=$('#arch'),archEl=arch.querySelector('.arch'),layers=[...arch.querySelectorAll('.layer')];
+if(!RM&&matchMedia('(pointer:fine)').matches){arch.addEventListener('pointermove',e=>{const r=arch.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+ archEl.style.transform=`rotateY(${x*8}deg) rotateX(${-y*6}deg)`;layers.forEach(l=>l.style.transform=`translate(${-x*l.dataset.depth}px,${-y*l.dataset.depth}px)`)});
+ arch.addEventListener('pointerleave',()=>{archEl.style.transform='';layers.forEach(l=>l.style.transform='')})}
+const hp=$('#hroute'),hL=hp.getTotalLength(),spark=$('#hspark'),hcoins=$('#hcoins');
+for(let i=0;i<6;i++)hcoins.appendChild(el('use',{href:'#coin',width:16,height:16,opacity:0}));
+let heroVisible=true;new IntersectionObserver(es=>heroVisible=es[0].isIntersecting).observe(arch);
+function hero(t){
+ $('#hflow').setAttribute('stroke-dashoffset',(-t*0.045).toFixed(1));
+ const f=(t/5200)%1,p=hp.getPointAtLength(hL*f);spark.setAttribute('cx',p.x);spark.setAttribute('cy',p.y);spark.setAttribute('opacity',Math.sin(Math.PI*f).toFixed(2));
+ $('#pin1').setAttribute('transform',`translate(452 ${420-5*Math.abs(Math.sin(t/420))})`);$('#pin2').setAttribute('transform',`translate(338 ${352-5*Math.abs(Math.sin(t/420+1.3))})`);
+ const q=(t/1400)%1;const r=$('#hring');r.setAttribute('rx',20+40*q);r.setAttribute('ry',6+12*q);r.setAttribute('opacity',(1-q).toFixed(2));
+ const cyc=(t/9000)%1,open=clamp((cyc-.72)/.06)*(1-clamp((cyc-.95)/.05));
+ const lid=$('#hchest');lid.setAttribute('transform',`translate(0 ${-4*Math.sin(t/500)*(1-open)})`);
+ [...hcoins.children].forEach((c,i)=>{const e=clamp((cyc-.74-i*.012)/.16);const a=-Math.PI/2+(i-2.5)*.42;c.setAttribute('x',368+Math.cos(a)*60*ease(e));c.setAttribute('y',214+Math.sin(a)*60*ease(e)+60*e*e);c.setAttribute('opacity',(e>0&&e<1?Math.sin(e*Math.PI):0).toFixed(2))});
+ $('#hsteps').textContent=(4760+Math.floor(t/350)).toLocaleString('en-US');
+ $('#hdist').textContent=Math.max(20,240-Math.floor(t/1400)*5%220)+' m away';
+ const tc=(t/7000)%1,ts=$('#htoast'),on=tc>.15&&tc<.55;ts.style.opacity=on?1:0;ts.style.transform=on?'none':'translateY(16px) scale(.9)';
+}
+
+/* ===== how it works: walker on the map ===== */
+const map=$('#map'),feet=$('#mfeet'),pins=$('#mpins'),walker=$('#mwalker'),mcoins=$('#mcoins');
+const R1=$('#mroute'),R2=$('#mroute2'),L1=R1.getTotalLength(),L2=R2.getTotalLength();
+const PINS=[[496,150,'#3B82F6'],[200,380,'#22C55E'],[548,300,'#94A3B8']];
+PINS.forEach(([x,y,c],i)=>{const g=el('g',{opacity:0});g.innerHTML=`<path d="M0 0C0 0-15-15-15-27a15 15 0 0 1 30 0C15-15 0 0 0 0z" fill="${c}" stroke="#fff" stroke-width="3"/><circle cy="-27" r="10" fill="#fff"/><use href="#chest" x="-8" y="-35" width="16" height="15"/>`;g.dataset.x=x;g.dataset.y=y;pins.appendChild(g)});
+for(let i=0;i<8;i++)mcoins.appendChild(el('use',{href:'#coin',width:22,height:22,opacity:0}));
+const FEET=[];for(let i=0;i<46;i++){const f=el('ellipse',{rx:4,ry:6.5,fill:'#0E3527',opacity:0});feet.appendChild(f);FEET.push(f)}
+const D=16000;const ST=[0,4500,7500,12500];
+const steps=[...document.querySelectorAll('.step')];let offset=0,last=-1;
+steps.forEach(b=>b.addEventListener('click',()=>{offset=ST[+b.dataset.s]-(performance.now()%D);}));
+function pathPt(path,L,f){const p=path.getPointAtLength(L*clamp(f));const q=path.getPointAtLength(L*clamp(f+.01));return[p.x,p.y,Math.atan2(q.y-p.y,q.x-p.x)]}
+function placeFeet(path,L,f,n0,count){const gap=15/L;for(let i=0;i<count;i++){const fi=f-i*gap;const fp=FEET[n0+i];if(fi<0){fp.setAttribute('opacity',0);continue}
+ const [x,y,a]=pathPt(path,L,fi);const side=(Math.floor(fi/gap)%2?1:-1)*6;const nx=-Math.sin(a)*side,ny=Math.cos(a)*side;
+ fp.setAttribute('cx',(x+nx).toFixed(1));fp.setAttribute('cy',(y+ny).toFixed(1));fp.setAttribute('transform',`rotate(${a*180/Math.PI+90} ${(x+nx).toFixed(1)} ${(y+ny).toFixed(1)})`);fp.setAttribute('opacity',(.55*(1-i/count)).toFixed(2))}}
+function how(now){
+ const t=((now+offset)%D+D)%D;const s=t<ST[1]?0:t<ST[2]?1:t<ST[3]?2:3;
+ if(s!==last){steps.forEach((b,i)=>{b.classList.toggle('on',i===s);b.setAttribute('aria-selected',i===s)});last=s}
+ const seg=[ST[1]-ST[0],ST[2]-ST[1],ST[3]-ST[2],D-ST[3]][s];const p=(t-ST[s])/seg;
+ steps.forEach((b,i)=>b.querySelector('.bar i').style.width=(i===s?p*100:0)+'%');
+ let x,y,a;
+ FEET.forEach(f=>f.setAttribute('opacity',0));
+ if(s===0){[x,y,a]=pathPt(R1,L1,p);placeFeet(R1,L1,p,0,22)}else{[x,y,a]=pathPt(R1,L1,1)}
+ if(s>=2){const f=s===2?ease(p):1;[x,y,a]=pathPt(R2,L2,f);placeFeet(R2,L2,f,22,18)}
+ walker.setAttribute('transform',`translate(${x.toFixed(1)} ${y.toFixed(1)})`);$('#mcone').setAttribute('transform',`rotate(${a*180/Math.PI+90})`);
+ $('#mhalo').setAttribute('r',22+6*Math.sin(now/300));
+ const stepsN=s===0?Math.round(1000*p):1000+(s>=2?Math.round(500*(s===2?p:1)):0);$('#msteps').textContent=(4000+stepsN).toLocaleString('en-US');
+ const pulses=s===0?(p>.97?5:4):4;[...$('#mpulse').children].forEach((i,k)=>i.style.background=k<pulses?'linear-gradient(90deg,#9B87FF,#6046F5)':'#E6E2F5');
+ const sc=$('#mscan');if(s===1){sc.setAttribute('r',(230*ease(clamp(p/.6))).toFixed(1));sc.setAttribute('opacity',(1-clamp((p-.6)/.4)*.6).toFixed(2))}else sc.setAttribute('opacity',s>1?.25:0);if(s>1)sc.setAttribute('r',230);
+ [...pins.children].forEach((g,i)=>{const e=s===0?0:s===1?clamp((p-.3-i*.12)/.2):1;const drop=(1-ease(e))*-40;const sel=s>=2&&i===0;const k=sel?1.25:1;const fade=s===3&&i>0?.35:1;
+  g.setAttribute('transform',`translate(${g.dataset.x} ${+g.dataset.y+drop}) scale(${k})`);g.setAttribute('opacity',(clamp(e*2)*fade*(s===3&&i===0?1-clamp((p-.1)/.2):1)).toFixed(2))});
+ $('#mnav').setAttribute('opacity',s===2?.9:0);$('#mnav').setAttribute('stroke-dashoffset',(-now/40).toFixed(1));
+ [...mcoins.children].forEach((c,i)=>{const e=s===3?clamp((p-.08-i*.02)/.45):0;const ang=-Math.PI/2+(i-3.5)*.4;c.setAttribute('x',(485+Math.cos(ang)*90*ease(e)).toFixed(1));c.setAttribute('y',(140+Math.sin(ang)*90*ease(e)+70*e*e).toFixed(1));c.setAttribute('opacity',(e>0&&e<1?Math.sin(e*Math.PI):0).toFixed(2))});
+ $('#mbanner').classList.toggle('on',s===3&&p>.15&&p<.92);
+}
+let howVisible=false;new IntersectionObserver(es=>howVisible=es[0].isIntersecting,{threshold:.2}).observe(map);
+
+/* ===== app screens carousel ===== */
+const SCR=[['landing','Welcome','Real explorers, a golden city and a route to treasure.'],['home','Today at a glance','Verified steps, Radar energy and today\'s mission.'],['walking-mode','Walking mode','Every 1,000 verified steps charges a Radar pulse.'],['radar-scan','Treasure Radar','One pulse sweeps 500 m and reveals hidden treasure.'],['walk-to-unlock','Walk to unlock','Directions on foot; extra steps unlock rare chests.'],['treasure-found','Treasure found','Movement points, badges and sponsor vouchers land in your collection.'],['fithub','FitHubs','Exclusive treasures and group walks in approved places.'],['monthly-hunt','The Grand Hunt','Clues, check-ins and walking targets, live.'],['leaderboard','Leaderboards','City, state and national ranks on verified steps.'],['friends-teams','Friends and teams','Walk together toward shared goals.']];
+const stage=$('#stage'),dots=$('#dots');let cur=0,auto;
+SCR.forEach(([f,t],i)=>{const d=document.createElement('div');d.className='ph';d.innerHTML=`<img src="assets/screens/${f}.webp" alt="MOVATREX app screen: ${t}" width="440" height="953" loading="lazy" decoding="async">`;d.onclick=()=>go(i);stage.appendChild(d);
+ const b=document.createElement('button');b.setAttribute('aria-label','Show screen '+(i+1)+': '+t);b.onclick=()=>go(i);dots.appendChild(b)});
+const phs=[...stage.children];
+function layout(){const n=SCR.length,w=innerWidth<600?150:230;phs.forEach((p,i)=>{let d=i-cur;if(d>n/2)d-=n;if(d<-n/2)d+=n;const ad=Math.abs(d);
+ p.style.transform=`translateX(${d*w}px) translateZ(0) scale(${1-ad*.14}) rotateY(${-d*10}deg)`;p.style.opacity=ad>2?0:1-ad*.28;p.style.zIndex=10-ad;p.style.filter=ad?`brightness(${1-ad*.18})`:'none';p.style.pointerEvents=ad>2?'none':'auto';p.setAttribute('aria-hidden',ad?'true':'false')});
+ [...dots.children].forEach((b,i)=>b.classList.toggle('on',i===cur));$('#capt').textContent=SCR[cur][1];$('#capd').textContent=SCR[cur][2]}
+function go(i){cur=(i+SCR.length)%SCR.length;layout();restart()}
+function restart(){clearInterval(auto);if(!RM)auto=setInterval(()=>{cur=(cur+1)%SCR.length;layout()},3800)}
+$('#prev').onclick=()=>go(cur-1);$('#next').onclick=()=>go(cur+1);
+let sx=null;stage.addEventListener('pointerdown',e=>sx=e.clientX);stage.addEventListener('pointerup',e=>{if(sx!==null&&Math.abs(e.clientX-sx)>40)go(cur+(e.clientX<sx?1:-1));sx=null});
+addEventListener('resize',layout);layout();restart();
+
+/* ===== Grand Hunt countdown: last Saturday of the month, 10:00 local ===== */
+function nextHunt(){const n=new Date();for(let m=0;m<3;m++){const d=new Date(n.getFullYear(),n.getMonth()+m+1,0,10);while(d.getDay()!==6)d.setDate(d.getDate()-1);if(d>n)return d}}
+const target=nextHunt();
+function cd(){let s=Math.max(0,Math.floor((target-new Date())/1000));const p=v=>String(v).padStart(2,'0');
+ $('#cd-d').textContent=p(Math.floor(s/86400));$('#cd-h').textContent=p(Math.floor(s%86400/3600));$('#cd-m').textContent=p(Math.floor(s%3600/60));$('#cd-s').textContent=p(s%60)}
+cd();setInterval(cd,1000);
+
+/* main loop */
+function loop(now){if(heroVisible)hero(now);if(howVisible)how(now);requestAnimationFrame(loop)}
+if(RM){hero(0);how(9000)}else requestAnimationFrame(loop);
+</script>
+</body>
+</html>
