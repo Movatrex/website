@@ -6,7 +6,8 @@ A one-page, SEO-ready pre-launch site for MOVATREX. It is plain HTML, CSS and Ja
 
 | What | Where | Now |
 |---|---|---|
-| Domain | `index.html` (canonical, Open Graph, JSON-LD), `robots.txt`, `sitemap.xml` | `https://www.movatrex.com/` is a placeholder. Search and replace it with the real domain. |
+| Domain | `index.html` (canonical, Open Graph, JSON-LD), `robots.txt`, `sitemap.xml` | `https://movatrex.com/` (apex). `www.movatrex.com` isn't connected to the Pages project yet: add it as a custom domain, or redirect it to the apex. |
+| Cache busting | `index.html`, `site.webmanifest` | Asset links carry `?v=YYYYMMDD`. When you replace an image, font or icon, bump the value everywhere so browsers fetch the new file instead of a cached copy. |
 | Waitlist and partner submissions | `index.html` forms | Open an email draft; visitors must send it. Waitlist forms (hero slide 3 and the waitlist section) go to `waitlist@movatrex.com`, partner enquiries to `hello@movatrex.com`. Replace this handoff with the Google Form URL when provided. |
 | Privacy policy | `index.html` footer | Describes the current email-draft handoff and intended use of submitted details. |
 | Prices | Premium section and FAQ | ₦1,500 monthly or ₦15,000 yearly in Nigeria; yearly payment saves ₦3,000. |
