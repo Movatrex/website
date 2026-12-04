@@ -48,13 +48,13 @@ The design uses African touches: a kente-style stripe, a mud-cloth pattern, warm
 
 MOVATREX imagery and identity assets:
 
-- `hero-launch.webp` is based on `REQUIREMENT DOC/movat.png`; the old clothing marks were replaced with the approved brand monogram.
+- The hero scene layers `hilltop-city.webp` with the transparent explorer cutout in `explorers.webp`, along with an animated route and treasure details.
 - `brand-logo-white.svg` and `brand-logo-dark.svg` are copied from `movatrex/web svg/`.
 - The app icons and social image use the approved icon artwork from `movatrex/icon/`.
 - The source brand folder is excluded from Git by `.gitignore`; deployed copies live in `assets/`.
 - `assets/screens/` holds stills from the design demo.
 
-Replace the hero with final photography when it's ready, keeping the same file name.
+Replace the hero scene with final photography when it's ready.
 
 ## Preview locally
 
